@@ -29,6 +29,15 @@ PARENT 0 0
 CAMERA 0
 PRIMITIVE 1 1 1 1 1 1 4294967295 1 "Models/Human/human.gltf" "" 0 0 1 1 1 1 0 1 1 0 0 0 1 0 1 1 0 0 0 4 "" "" "{}"
 DIRECTIONAL_LIGHT 0
+COMPONENTS 1
+COMPONENT "SkeletalAnimation" object 2 "fields" object 21 "applyRootMotion" bool 1 "blendClipAsset" string "" "blendLoop" bool 1 "blendSpeed" float 1 "blendWeight" float 0 "clipAsset" string "" "controllerAsset" string "asset://4eb8d3ef-4886-4297-940a-0ae276a0c63c" "controllerParameters" string "{}" "crossfadeDuration" float 0.20000000298023224 "elapsed" float 0 "layerAsset" string "" "loop" bool 1 "playbackSpeed" float 1 "playing" bool 1 "reverseEvents" bool 0 "rootMotion" bool 0 "rootMotionAxes" object 2 "fields" object 3 "x" float 1 "y" float 0 "z" float 1 "type" string "Vector3" "rootMotionJoint" string "" "rootMotionRotation" bool 1 "speedCurveAsset" string "" "speedCurveDuration" float 0 "type" string "SkeletalAnimation"
+END_ENTITY
+ENTITY 13774868649967200239 4 "Camera"
+TRANSFORM 0 2 -5.45136166 0 0 0 1 1 1 1
+PARENT 0 0
+CAMERA 1 0.785398185 0.100000001 1000 1 1 0
+PRIMITIVE 0
+DIRECTIONAL_LIGHT 0
 COMPONENTS 0
 END_ENTITY
 END_LEVEL
