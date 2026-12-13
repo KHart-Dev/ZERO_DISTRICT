@@ -1,0 +1,34 @@
+NEXUS_LEVEL 18
+LEVEL "Startup"
+LIGHTING 0
+ENVIRONMENT "" 1 0
+ENTITY 13774868649967200239 1 "Sky"
+TRANSFORM 0 0 0 0 0 0 1 1 1 1
+PARENT 0 0
+CAMERA 0
+PRIMITIVE 0
+DIRECTIONAL_LIGHT 0
+COMPONENTS 4
+COMPONENT "ExponentialHeightFog" object 2 "fields" object 9 "atmosphereContribution" float 1 "color" array 3 float 0.44999998807907104 float 0.55000001192092896 float 0.64999997615814209 "cutoffDistance" float 0 "density" float 0.0099999997764825821 "enabled" bool 1 "heightFalloff" float 0.20000000298023224 "heightOffset" float 0 "maxOpacity" float 1 "startDistance" float 0 "type" string "ExponentialHeightFog"
+COMPONENT "SkyAtmosphere" object 2 "fields" object 10 "driveSun" bool 1 "enabled" bool 1 "mieAnisotropy" float 0.80000001192092896 "mieScale" float 1 "nightIntensity" float 0.0020000000949949026 "rayleighScale" float 1 "skyIntensity" float 1 "sunAzimuth" float -90 "sunIntensity" float 4 "timeOfDay" float 13.359999656677246 "type" string "SkyAtmosphere"
+COMPONENT "SkyLight" object 2 "fields" object 3 "enabled" bool 1 "intensity" float 1 "useAtmosphere" bool 1 "type" string "SkyLight"
+COMPONENT "SkyRenderer" object 2 "fields" object 2 "enabled" bool 1 "intensity" float 1 "type" string "SkyRenderer"
+END_ENTITY
+ENTITY 13774868649967200239 2 "Floor"
+TRANSFORM 0 0 0 0 0 0 1 50 0.200000003 50
+PARENT 0 0
+CAMERA 0
+PRIMITIVE 1 1 1 1 1 1 4294967295 1 "" "" 0 0 1 1 1 1 0 1 1 0 0 0 1 1 1 1 0 0 0 4 "engine://asset://8f01036e-c0d8-4c7a-8e5d-b4450093ed0b" "" "{}"
+DIRECTIONAL_LIGHT 0
+COMPONENTS 1
+COMPONENT "Collider" object 2 "fields" object 13 "center" array 3 float 0 float 0 float 0 "collisionLayer" int 0 "collisionMask" int -1 "enabled" bool 1 "friction" float 0.5 "halfExtent" array 3 float 0.5 float 0.5 float 0.5 "halfHeight" float 0.5 "localRotation" array 3 float 0 float 0 float 0 "meshAsset" string "" "radius" float 0.5 "restitution" float 0 "sensor" bool 0 "shape" int 0 "type" string "Collider"
+END_ENTITY
+ENTITY 13774868649967200239 3 "Player_Ren"
+TRANSFORM 0 0.104089499 0 0 0 0 1 1 1 1
+PARENT 0 0
+CAMERA 0
+PRIMITIVE 1 1 1 1 1 1 4294967295 1 "Models/Human/human.gltf" "" 0 0 1 1 1 1 0 1 1 0 0 0 1 0 1 1 0 0 0 4 "" "" "{}"
+DIRECTIONAL_LIGHT 0
+COMPONENTS 0
+END_ENTITY
+END_LEVEL

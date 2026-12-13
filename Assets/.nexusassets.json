@@ -1,0 +1,37 @@
+{
+  "aliases": {
+    ".nexus-trash/4af00629-bfae-4a0c-b907-fd180cc294b7/ia_attack.inputaction": "3c2aea31-0b06-40d0-beb8-ba86f5b994b9",
+    ".nexus-trash/4af00629-bfae-4a0c-b907-fd180cc294b7/ia_cancel.inputaction": "f20de04c-7bda-4785-a231-08fe7aeb0942",
+    ".nexus-trash/4af00629-bfae-4a0c-b907-fd180cc294b7/ia_confirm.inputaction": "62d14a6f-60f1-4a55-a0f7-7b1b04710df0",
+    ".nexus-trash/4af00629-bfae-4a0c-b907-fd180cc294b7/ia_jump.inputaction": "167110ff-ba0d-4f63-9bcf-9b2aaa9d75e5",
+    ".nexus-trash/4af00629-bfae-4a0c-b907-fd180cc294b7/ia_look.inputaction": "263db454-c3a2-4308-bdc3-cd166d457683",
+    ".nexus-trash/4af00629-bfae-4a0c-b907-fd180cc294b7/ia_move.inputaction": "019b6668-c568-4272-a808-099805ddb8cf",
+    ".nexus-trash/4af00629-bfae-4a0c-b907-fd180cc294b7/ia_pause.inputaction": "571f86c9-1ea8-4324-be17-61518c11198e",
+    ".nexus-trash/4af00629-bfae-4a0c-b907-fd180cc294b7/imc_common.inputcontext": "d243ce10-cdd6-430e-a1a6-842f8846e8f2",
+    ".nexus-trash/4af00629-bfae-4a0c-b907-fd180cc294b7/imc_gameplay.inputcontext": "2f9e1619-63af-43fe-b7ef-cb70025d2e5e",
+    ".nexus-trash/4af00629-bfae-4a0c-b907-fd180cc294b7/imc_menu.inputcontext": "e4f6caba-054c-4ef2-ac38-a8919eb584cd",
+    "input/ia_attack.inputaction": "3c2aea31-0b06-40d0-beb8-ba86f5b994b9",
+    "input/ia_cancel.inputaction": "f20de04c-7bda-4785-a231-08fe7aeb0942",
+    "input/ia_confirm.inputaction": "62d14a6f-60f1-4a55-a0f7-7b1b04710df0",
+    "input/ia_jump.inputaction": "167110ff-ba0d-4f63-9bcf-9b2aaa9d75e5",
+    "input/ia_look.inputaction": "263db454-c3a2-4308-bdc3-cd166d457683",
+    "input/ia_move.inputaction": "019b6668-c568-4272-a808-099805ddb8cf",
+    "input/ia_pause.inputaction": "571f86c9-1ea8-4324-be17-61518c11198e",
+    "input/imc_common.inputcontext": "d243ce10-cdd6-430e-a1a6-842f8846e8f2",
+    "input/imc_gameplay.inputcontext": "2f9e1619-63af-43fe-b7ef-cb70025d2e5e",
+    "input/imc_menu.inputcontext": "e4f6caba-054c-4ef2-ac38-a8919eb584cd"
+  },
+  "assets": {
+    "019b6668-c568-4272-a808-099805ddb8cf": ".nexus-trash/4af00629-bfae-4a0c-b907-fd180cc294b7/IA_Move.inputaction",
+    "167110ff-ba0d-4f63-9bcf-9b2aaa9d75e5": ".nexus-trash/4af00629-bfae-4a0c-b907-fd180cc294b7/IA_Jump.inputaction",
+    "263db454-c3a2-4308-bdc3-cd166d457683": ".nexus-trash/4af00629-bfae-4a0c-b907-fd180cc294b7/IA_Look.inputaction",
+    "2f9e1619-63af-43fe-b7ef-cb70025d2e5e": ".nexus-trash/4af00629-bfae-4a0c-b907-fd180cc294b7/IMC_Gameplay.inputcontext",
+    "3c2aea31-0b06-40d0-beb8-ba86f5b994b9": ".nexus-trash/4af00629-bfae-4a0c-b907-fd180cc294b7/IA_Attack.inputaction",
+    "571f86c9-1ea8-4324-be17-61518c11198e": ".nexus-trash/4af00629-bfae-4a0c-b907-fd180cc294b7/IA_Pause.inputaction",
+    "62d14a6f-60f1-4a55-a0f7-7b1b04710df0": ".nexus-trash/4af00629-bfae-4a0c-b907-fd180cc294b7/IA_Confirm.inputaction",
+    "d243ce10-cdd6-430e-a1a6-842f8846e8f2": ".nexus-trash/4af00629-bfae-4a0c-b907-fd180cc294b7/IMC_Common.inputcontext",
+    "e4f6caba-054c-4ef2-ac38-a8919eb584cd": ".nexus-trash/4af00629-bfae-4a0c-b907-fd180cc294b7/IMC_Menu.inputcontext",
+    "f20de04c-7bda-4785-a231-08fe7aeb0942": ".nexus-trash/4af00629-bfae-4a0c-b907-fd180cc294b7/IA_Cancel.inputaction"
+  },
+  "version": 1
+}
