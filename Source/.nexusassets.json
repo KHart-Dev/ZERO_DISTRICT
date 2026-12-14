@@ -1,0 +1,13 @@
+{
+  "aliases": {
+    "managedgameplay/camera/orbitrotate.cs": "ef45fc0f-ee78-4a55-b7d8-847a6f4ee11b",
+    "managedgameplay/player/playermove.cs": "24f85ed4-a4be-4fa9-8914-dcafc30004dc",
+    "managedgameplay/playercontroller.cs": "968c92b6-3d16-401a-9283-fed58f79a12f"
+  },
+  "assets": {
+    "24f85ed4-a4be-4fa9-8914-dcafc30004dc": "ManagedGameplay/Player/PlayerMove.cs",
+    "968c92b6-3d16-401a-9283-fed58f79a12f": "ManagedGameplay/PlayerController.cs",
+    "ef45fc0f-ee78-4a55-b7d8-847a6f4ee11b": "ManagedGameplay/Camera/OrbitRotate.cs"
+  },
+  "version": 1
+}

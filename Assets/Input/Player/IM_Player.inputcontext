@@ -1,0 +1,50 @@
+{
+  "mappings": [
+    {
+      "action": "asset://88b797bc-cf39-4981-8972-afdffff9ceae",
+      "code": 87,
+      "modifiers": [],
+      "scale": [
+        0.0,
+        1.0
+      ],
+      "slot": 0,
+      "source": 0
+    },
+    {
+      "action": "asset://88b797bc-cf39-4981-8972-afdffff9ceae",
+      "code": 65,
+      "modifiers": [],
+      "scale": [
+        -1.0,
+        0.0
+      ],
+      "slot": 0,
+      "source": 0
+    },
+    {
+      "action": "asset://88b797bc-cf39-4981-8972-afdffff9ceae",
+      "code": 68,
+      "modifiers": [],
+      "scale": [
+        1.0,
+        0.0
+      ],
+      "slot": 0,
+      "source": 0
+    },
+    {
+      "action": "asset://88b797bc-cf39-4981-8972-afdffff9ceae",
+      "code": 83,
+      "modifiers": [],
+      "scale": [
+        0.0,
+        -1.0
+      ],
+      "slot": 0,
+      "source": 0
+    }
+  ],
+  "name": "PlayerMove",
+  "version": 1
+}
