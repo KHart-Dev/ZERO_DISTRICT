@@ -40,6 +40,15 @@ CAMERA 1 0.785398185 0.100000001 1000 1 1 0
 PRIMITIVE 0
 DIRECTIONAL_LIGHT 0
 COMPONENTS 1
-COMPONENT "Script" object 2 "fields" object 5 "additional" array 0 "enabled" bool 1 "propertyState" string "{\"schemaVersion\":1,\"types\":{\"ManagedGameplay.behaviours.OrbitRotate\":{\"values\":{\"distance\":{\"Float\":10.0},\"followSpeed\":{\"Float\":5.0},\"height\":{\"Float\":4.0},\"sensitivity\":{\"Float\":5.0},\"target\":{\"EntityReference\":\"bf2a2a0e04f5a7ef0000000000000003\"}},\"version\":1}}}" "scriptType" string "ManagedGameplay.behaviours.OrbitRotate" "slotId" object 2 "fields" object 2 "high" uint 1164293086409878460 "low" uint 2 "type" string "PersistentId" "type" string "Script"
+COMPONENT "Script" object 2 "fields" object 5 "additional" array 0 "enabled" bool 1 "propertyState" string "{\"schemaVersion\":1,\"types\":{\"ManagedGameplay.behaviours.OrbitRotate\":{\"values\":{\"distance\":{\"Float\":5.96999979019165},\"followSpeed\":{\"Float\":5.0},\"height\":{\"Float\":1.100000023841858},\"sensitivity\":{\"Float\":5.0},\"target\":{\"EntityReference\":\"bf2a2a0e04f5a7ef0000000000000003\"}},\"version\":1}}}" "scriptType" string "ManagedGameplay.behaviours.OrbitRotate" "slotId" object 2 "fields" object 2 "high" uint 1164293086409878460 "low" uint 2 "type" string "PersistentId" "type" string "Script"
+END_ENTITY
+ENTITY 10818085213696764893 1 "DoorFrame"
+TRANSFORM 3.63608694 1.25 1.48786712 0 0 0 1 1.20000005 2.29999995 0.25
+PARENT 0 0
+CAMERA 0
+PRIMITIVE 1 1 1 1 1 1 4294967295 1 "" "" 0 0 1 1 1 1 0 1 1 0 0 0 1 9 1 1 0 0 0 4 "engine://asset://8f01036e-c0d8-4c7a-8e5d-b4450093ed0b" "" "{}"
+DIRECTIONAL_LIGHT 0
+COMPONENTS 1
+COMPONENT "Collider" object 2 "fields" object 13 "center" array 3 float 0 float 0 float 0 "collisionLayer" int 0 "collisionMask" int -1 "enabled" bool 1 "friction" float 0.5 "halfExtent" array 3 float 0.5 float 0.5 float 0.5 "halfHeight" float 0.5 "localRotation" array 3 float 0 float 0 float 0 "meshAsset" string ":primitive/9" "radius" float 0.5 "restitution" float 0 "sensor" bool 0 "shape" int 3 "type" string "Collider"
 END_ENTITY
 END_LEVEL
