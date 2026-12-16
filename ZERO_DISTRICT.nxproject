@@ -2,7 +2,7 @@
   "engine": {
     "association": "installed",
     "id": "nexus",
-    "version": "2.0.1"
+    "version": "2.0.6"
   },
   "name": "ZERO_DISTRICT",
   "paths": {
