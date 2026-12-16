@@ -10,7 +10,7 @@ PRIMITIVE 0
 DIRECTIONAL_LIGHT 0
 COMPONENTS 4
 COMPONENT "ExponentialHeightFog" object 2 "fields" object 9 "atmosphereContribution" float 1 "color" array 3 float 0.44999998807907104 float 0.55000001192092896 float 0.64999997615814209 "cutoffDistance" float 0 "density" float 0.0099999997764825821 "enabled" bool 1 "heightFalloff" float 0.20000000298023224 "heightOffset" float 0 "maxOpacity" float 1 "startDistance" float 0 "type" string "ExponentialHeightFog"
-COMPONENT "SkyAtmosphere" object 2 "fields" object 10 "driveSun" bool 1 "enabled" bool 1 "mieAnisotropy" float 0.80000001192092896 "mieScale" float 1 "nightIntensity" float 0.0020000000949949026 "rayleighScale" float 1 "skyIntensity" float 1 "sunAzimuth" float -90 "sunIntensity" float 4 "timeOfDay" float 13.359999656677246 "type" string "SkyAtmosphere"
+COMPONENT "SkyAtmosphere" object 2 "fields" object 10 "driveSun" bool 1 "enabled" bool 1 "mieAnisotropy" float 0.80000001192092896 "mieScale" float 1 "nightIntensity" float 0.0020000000949949026 "rayleighScale" float 1 "skyIntensity" float 1 "sunAzimuth" float -90 "sunIntensity" float 4 "timeOfDay" float 14.090000152587891 "type" string "SkyAtmosphere"
 COMPONENT "SkyLight" object 2 "fields" object 3 "enabled" bool 1 "intensity" float 1 "useAtmosphere" bool 1 "type" string "SkyLight"
 COMPONENT "SkyRenderer" object 2 "fields" object 2 "enabled" bool 1 "intensity" float 1 "type" string "SkyRenderer"
 END_ENTITY
@@ -29,8 +29,9 @@ PARENT 0 0
 CAMERA 0
 PRIMITIVE 1 1 1 1 1 1 4294967295 1 "Models/Human/human.gltf" "" 0 0 1 1 1 1 0 1 1 0 0 0 1 0 1 1 0 0 0 4 "" "" "{}"
 DIRECTIONAL_LIGHT 0
-COMPONENTS 1
-COMPONENT "SkeletalAnimation" object 2 "fields" object 21 "applyRootMotion" bool 1 "blendClipAsset" string "" "blendLoop" bool 1 "blendSpeed" float 1 "blendWeight" float 0 "clipAsset" string "" "controllerAsset" string "asset://4eb8d3ef-4886-4297-940a-0ae276a0c63c" "controllerParameters" string "{}" "crossfadeDuration" float 0.20000000298023224 "elapsed" float 0 "layerAsset" string "" "loop" bool 1 "playbackSpeed" float 1 "playing" bool 1 "reverseEvents" bool 0 "rootMotion" bool 0 "rootMotionAxes" object 2 "fields" object 3 "x" float 1 "y" float 0 "z" float 1 "type" string "Vector3" "rootMotionJoint" string "" "rootMotionRotation" bool 1 "speedCurveAsset" string "" "speedCurveDuration" float 0 "type" string "SkeletalAnimation"
+COMPONENTS 2
+COMPONENT "Script" object 2 "fields" object 5 "additional" array 0 "enabled" bool 1 "propertyState" string "" "scriptType" string "ManagedGameplay.behaviours.PlayerMove" "slotId" object 2 "fields" object 2 "high" uint 3055949650574993775 "low" uint 1 "type" string "PersistentId" "type" string "Script"
+COMPONENT "SkeletalAnimation" object 2 "fields" object 21 "applyRootMotion" bool 1 "blendClipAsset" string "" "blendLoop" bool 1 "blendSpeed" float 1 "blendWeight" float 0 "clipAsset" string "" "controllerAsset" string "asset://4eb8d3ef-4886-4297-940a-0ae276a0c63c" "controllerParameters" string "{\"Parameter1\":0.0}" "crossfadeDuration" float 0.20000000298023224 "elapsed" float 0 "layerAsset" string "" "loop" bool 1 "playbackSpeed" float 1 "playing" bool 1 "reverseEvents" bool 0 "rootMotion" bool 0 "rootMotionAxes" object 2 "fields" object 3 "x" float 1 "y" float 0 "z" float 1 "type" string "Vector3" "rootMotionJoint" string "" "rootMotionRotation" bool 1 "speedCurveAsset" string "" "speedCurveDuration" float 0 "type" string "SkeletalAnimation"
 END_ENTITY
 ENTITY 13774868649967200239 4 "Camera"
 TRANSFORM 0 2 -5.45136166 0 0 0 1 1 1 1
@@ -38,6 +39,16 @@ PARENT 0 0
 CAMERA 1 0.785398185 0.100000001 1000 1 1 0
 PRIMITIVE 0
 DIRECTIONAL_LIGHT 0
-COMPONENTS 0
+COMPONENTS 1
+COMPONENT "Script" object 2 "fields" object 5 "additional" array 0 "enabled" bool 1 "propertyState" string "{\"schemaVersion\":1,\"types\":{\"ManagedGameplay.behaviours.OrbitRotate\":{\"values\":{\"distance\":{\"Float\":5.96999979019165},\"followSpeed\":{\"Float\":5.0},\"height\":{\"Float\":1.100000023841858},\"sensitivity\":{\"Float\":5.0},\"target\":{\"EntityReference\":\"bf2a2a0e04f5a7ef0000000000000003\"}},\"version\":1}}}" "scriptType" string "ManagedGameplay.behaviours.OrbitRotate" "slotId" object 2 "fields" object 2 "high" uint 1164293086409878460 "low" uint 2 "type" string "PersistentId" "type" string "Script"
+END_ENTITY
+ENTITY 10818085213696764893 1 "DoorFrame"
+TRANSFORM 3.63608694 1.25 1.48786712 0 0 0 1 1.20000005 2.29999995 0.25
+PARENT 0 0
+CAMERA 0
+PRIMITIVE 1 1 1 1 1 1 4294967295 1 "" "" 0 0 1 1 1 1 0 1 1 0 0 0 1 9 1 1 0 0 0 4 "engine://asset://8f01036e-c0d8-4c7a-8e5d-b4450093ed0b" "" "{}"
+DIRECTIONAL_LIGHT 0
+COMPONENTS 1
+COMPONENT "Collider" object 2 "fields" object 13 "center" array 3 float 0 float 0 float 0 "collisionLayer" int 0 "collisionMask" int -1 "enabled" bool 1 "friction" float 0.5 "halfExtent" array 3 float 0.5 float 0.5 float 0.5 "halfHeight" float 0.5 "localRotation" array 3 float 0 float 0 float 0 "meshAsset" string ":primitive/9" "radius" float 0.5 "restitution" float 0 "sensor" bool 0 "shape" int 3 "type" string "Collider"
 END_ENTITY
 END_LEVEL

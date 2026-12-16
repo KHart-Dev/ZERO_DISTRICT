@@ -1,20 +1,10 @@
 {
-  "version": 2,
   "contexts": [
     {
-      "asset": "Input/IMC_Gameplay.inputcontext",
-      "priority": 0,
-      "active": true
-    },
-    {
-      "asset": "Input/IMC_Common.inputcontext",
-      "priority": 0,
-      "active": true
-    },
-    {
-      "asset": "Input/IMC_Menu.inputcontext",
-      "priority": 100,
-      "active": false
+      "active": true,
+      "asset": "asset://62c62b94-f31d-4c5c-a26e-87d614e966cd",
+      "priority": 0
     }
-  ]
+  ],
+  "version": 2
 }
