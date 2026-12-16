@@ -1,0 +1,28 @@
+{
+  "engine": {
+    "association": "installed",
+    "id": "nexus",
+    "version": "2.0.6"
+  },
+  "name": "ZERO_DISTRICT",
+  "paths": {
+    "assets": "Assets",
+    "config": "Config",
+    "levels": "Levels",
+    "source": "Source"
+  },
+  "projectId": "84c96172-d1c2-4117-bc6a-b48d47aa4d34",
+  "projectVersion": "0.1.0",
+  "schemaVersion": 1,
+  "startupLevel": "Levels/Startup.level",
+  "modules": [
+    {
+      "id": "ManagedGameplay",
+      "name": "ManagedGameplay",
+      "language": "CSharp",
+      "path": "Source/ManagedGameplay",
+      "type": "Game",
+      "dependencies": []
+    }
+  ]
+}

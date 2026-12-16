@@ -1,0 +1,28 @@
+{
+  "entry": "Idle",
+  "parameters": [
+    {
+      "name": "Parameter1",
+      "type": "Float",
+      "value": 0.0
+    }
+  ],
+  "states": [
+    {
+      "asset": "asset://e6c3a4f6-1c83-49e0-8ffd-043d1ec48ac6",
+      "blend": "Clip",
+      "loop": true,
+      "motions": [],
+      "name": "Idle",
+      "parameterX": "Speed",
+      "parameterY": "Direction",
+      "position": [
+        50.10002517700195,
+        14.450057029724121
+      ],
+      "speed": 1.0
+    }
+  ],
+  "transitions": [],
+  "version": 1
+}

@@ -1,0 +1,50 @@
+{
+  "mappings": [
+    {
+      "action": "asset://a819f09f-75ad-49d9-9d65-bbc33ab22560",
+      "code": 74,
+      "modifiers": [],
+      "scale": [
+        -1.0,
+        0.0
+      ],
+      "slot": 0,
+      "source": 0
+    },
+    {
+      "action": "asset://a819f09f-75ad-49d9-9d65-bbc33ab22560",
+      "code": 76,
+      "modifiers": [],
+      "scale": [
+        1.0,
+        0.0
+      ],
+      "slot": 0,
+      "source": 0
+    },
+    {
+      "action": "asset://a819f09f-75ad-49d9-9d65-bbc33ab22560",
+      "code": 73,
+      "modifiers": [],
+      "scale": [
+        0.0,
+        1.0
+      ],
+      "slot": 0,
+      "source": 0
+    },
+    {
+      "action": "asset://a819f09f-75ad-49d9-9d65-bbc33ab22560",
+      "code": 75,
+      "modifiers": [],
+      "scale": [
+        0.0,
+        -1.0
+      ],
+      "slot": 0,
+      "source": 0
+    }
+  ],
+  "name": "OrbitRotate",
+  "version": 1
+}
