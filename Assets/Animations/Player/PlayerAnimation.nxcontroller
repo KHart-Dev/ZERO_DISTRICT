@@ -1,8 +1,8 @@
 {
-  "entry": "Idle",
+  "entry": "Locomotion",
   "parameters": [
     {
-      "name": "Parameter1",
+      "name": "Speed",
       "type": "Float",
       "value": 0.0
     }
@@ -10,15 +10,40 @@
   "states": [
     {
       "asset": "asset://e6c3a4f6-1c83-49e0-8ffd-043d1ec48ac6",
-      "blend": "Clip",
+      "blend": "1D",
       "loop": true,
-      "motions": [],
-      "name": "Idle",
+      "motions": [
+        {
+          "asset": "asset://e6c3a4f6-1c83-49e0-8ffd-043d1ec48ac6",
+          "speed": 1.0,
+          "x": 0.0,
+          "y": 0.0
+        },
+        {
+          "asset": "asset://fd7ebc3a-def9-40fd-9685-6c68efe8d74b",
+          "speed": 1.0,
+          "x": 0.20200000703334808,
+          "y": 0.0
+        },
+        {
+          "asset": "asset://fd7ebc3a-def9-40fd-9685-6c68efe8d74b",
+          "speed": 1.0,
+          "x": 1.9211822748184204,
+          "y": 0.0
+        },
+        {
+          "asset": "asset://b02e3378-558a-49f5-9e7d-30fbd628c01f",
+          "speed": 1.0,
+          "x": 6.0,
+          "y": 0.0
+        }
+      ],
+      "name": "Locomotion",
       "parameterX": "Speed",
       "parameterY": "Direction",
       "position": [
-        50.10002517700195,
-        14.450057029724121
+        350.8635559082031,
+        -16.939443588256836
       ],
       "speed": 1.0
     }

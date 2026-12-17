@@ -55,6 +55,9 @@
         <member name="M:Nexus.Managed.Entity.GetScripts">
             <summary>保存された順序で関連付けを取得する。Behaviour object自体は公開しない。</summary>
         </member>
+        <member name="T:Nexus.Managed.LocalTransformProxy">
+            <summary>親空間のLocal Transform。各setterは他の成分を最新値から保持して即時反映する。</summary>
+        </member>
         <member name="T:Nexus.Managed.GameWorld">
             <summary>現在のゲームセッションの World。所有スレッドでエンティティやサービスにアクセスできます。</summary>
         </member>
@@ -278,6 +281,9 @@
         <member name="M:Nexus.Managed.ScriptPropertyMetadata.Convert(System.Text.Json.Nodes.JsonNode)">
             <summary>kindに一致する値だけをsetterへ渡し、暗黙の型変更を避ける。</summary>
         </member>
+        <member name="T:Nexus.Managed.ScriptValueShape">
+            <summary>追加型だけの値契約。型参照は世代のMetadataが所有し、Editorには値の記述だけを渡す。</summary>
+        </member>
         <member name="M:Nexus.Managed.GameComponent.Get``1(System.String)">
             <summary>共通Propertyの値をコピーする。対応型はbool / int / float / string / Vector2～4 / int32 Enum。</summary>
         </member>
@@ -325,6 +331,9 @@
         </member>
         <member name="M:Nexus.Managed.NativeFunction.Invoke(Nexus.Managed.NativeValue[])">
             <summary>一回の同期呼出しで値を渡す。例外を扱うのはFacadeまたはゲームの呼出元。</summary>
+        </member>
+        <member name="T:Nexus.Managed.Collision">
+            <summary>受け手を起点にした接触。ExitではOtherが破棄済みの場合がある。</summary>
         </member>
         <member name="T:Nexus.Managed.PhysicsGroundHit">
             <summary>下向きの地面照会結果。斜面の上限を超えた場合も接触面の値を保持する。</summary>
@@ -571,6 +580,9 @@
         </member>
         <member name="M:Nexus.Managed.GameMath.EulerDegrees(System.Numerics.Vector3)">
             <summary>度単位の(X pitch, Y yaw, Z roll)。System.NumericsのYawPitchRoll規則で生成する。</summary>
+        </member>
+        <member name="M:Nexus.Managed.GameMath.ToEulerDegrees(System.Numerics.Quaternion)">
+            <summary>EulerDegreesの逆変換。pitch ±90度ではrollを0にしてyawへ集約する。</summary>
         </member>
         <member name="M:Nexus.Managed.GameMath.LookRotation(System.Numerics.Vector3,System.Numerics.Vector3)">
             <summary>ローカル+Zをforwardへ向ける。ゼロ方向や平行なupは曖昧なので拒否する。</summary>

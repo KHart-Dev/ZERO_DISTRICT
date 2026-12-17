@@ -10,7 +10,7 @@ public sealed class PlayerMove : ScriptBehaviour
 {
     [Header("Basic")]
     [Expose(Id = "moveSpeed")]
-    private float MoveSpeed{get;set;} = 5.0f;
+    public float MoveSpeed{get;set;} = 5.0f;
 
     protected override void OnUpdate(float deltaTime)
     {
@@ -18,7 +18,7 @@ public sealed class PlayerMove : ScriptBehaviour
         var actions = World.ReadActions();
         var movement = actions.Vector2("PlayerMove");
 
-        if (movement == Vector2.Zero || !Entity.TryGetTransform(out var transform))
+        if (!Entity.TryGetTransform(out var transform))
         {
             return;
         }
@@ -28,6 +28,16 @@ public sealed class PlayerMove : ScriptBehaviour
             ? Vector2.Normalize(movement)
             : movement;
 
+        // アニメーションの速度を更新
+        // *moveをしているときは、アニメーションの速度を更新する
+        MoveAnimationTransition(Entity, MoveSpeed * direction);
+
+        // 移動量が0なら処理を終了
+        if (movement == Vector2.Zero)
+        {
+            return;
+        }
+
         // 移動
         transform.Translation.X += direction.X * MoveSpeed * deltaTime;
         transform.Translation.Z += direction.Y * MoveSpeed * deltaTime;
@@ -36,6 +46,16 @@ public sealed class PlayerMove : ScriptBehaviour
         transform.Rotation = GameMath.LookRotation(new Vector3(-direction.X,0,-direction.Y));
 
         Entity.Transform = transform;
+    }
+
+    // 速度によってアニメーションを更新
+    private void MoveAnimationTransition(Entity entity,Vector2 speed)
+    {
+        if(entity.TryGetComponent<SkeletalAnimation>(out var animation))
+        {
+            animation.SetFloat("Speed", speed.Length());
+            Debug.Log($"Speed: {speed.Length()}");
+        }
     }
 
 }

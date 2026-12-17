@@ -1,13 +1,21 @@
 {
   "consumeInput": true,
   "displayName": "PlayerMove",
-  "modifiers": [],
+  "modifiers": [
+    {
+      "kind": 3,
+      "value": [
+        0.20000000298023224,
+        1.0
+      ]
+    }
+  ],
   "name": "PlayerMove",
   "trigger": {
     "chord": "",
     "kind": 0,
     "seconds": 0.5,
-    "threshold": 0.5
+    "threshold": 0.20609135925769806
   },
   "type": 2,
   "version": 1
