@@ -1,4 +1,7 @@
-giMode "Off"
+experimentalMeshletBindingReuse "true"
+experimentalRetainedRenderPreparation "true"
+experimentalShadowDrawConstantVaReuse "true"
+giMode "DDGI"
 gizmo "true"
 grid "true"
 viewport "true"

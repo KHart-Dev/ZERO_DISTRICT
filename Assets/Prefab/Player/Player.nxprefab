@@ -1,0 +1,18 @@
+NEXUS_PREFAB 1
+NEXUS_LEVEL 19
+LEVEL "Prefab"
+LIGHTING 0
+ENVIRONMENT "" 1 0
+ENTITY 13774868649967200239 3 "Player_Ren"
+TRANSFORM 0 0.104089499 0 0 0 0 1 1 1 1
+PARENT 0 0
+CAMERA 0
+PRIMITIVE 1 1 1 1 1 1 66 1 "Models/Human/human.gltf" "" 1 1 0.401975006 0.13286823 0.70837599 1 0 0.5 0 0 0 0 0 0 1 1 0 0 0 4 "" "" "{}" "[]"
+DIRECTIONAL_LIGHT 0
+COMPONENTS 4
+COMPONENT "Collider" object 2 "fields" object 13 "center" array 3 float 0 float 0.9100000262260437 float 0 "collisionLayer" int 2 "collisionMask" int -1 "enabled" bool 1 "friction" float 0.5 "halfExtent" array 3 float 0.5 float 0.5 float 0.5 "halfHeight" float 0.70999997854232788 "localRotation" array 3 float 0 float 0 float 0 "meshAsset" string "" "radius" float 0.23999999463558197 "restitution" float 0 "sensor" bool 0 "shape" int 2 "type" string "Collider"
+COMPONENT "RigidBody" object 2 "fields" object 21 "allowSleeping" bool 1 "angularDamping" float 0.05000000074505806 "angularVelocity" array 3 float 0 float 0 float 0 "collisionLayer" int 0 "collisionMask" int -1 "continuous" bool 0 "enabled" bool 1 "friction" float 0.5 "gravityScale" float 1 "halfExtent" array 3 float 0.5 float 0.5 float 0.5 "halfHeight" float 0.5 "linearDamping" float 0.05000000074505806 "mass" float 1 "motion" int 1 "positionConstraints" int 0 "radius" float 0.5 "restitution" float 0 "rotationConstraints" int 0 "sensor" bool 0 "shape" int 0 "velocity" array 3 float 0 float 0 float 0 "type" string "RigidBody"
+COMPONENT "Script" object 2 "fields" object 5 "additional" array 0 "enabled" bool 1 "propertyState" string "{\"schemaVersion\":1,\"types\":{\"ManagedGameplay.behaviours.PlayerMove\":{\"values\":{\"moveSpeed\":{\"Float\":7.130000114440918}},\"version\":1}}}" "scriptType" string "ManagedGameplay.behaviours.PlayerMove" "slotId" object 2 "fields" object 2 "high" uint 3055949650574993775 "low" uint 1 "type" string "PersistentId" "type" string "Script"
+COMPONENT "SkeletalAnimation" object 2 "fields" object 21 "applyRootMotion" bool 1 "blendClipAsset" string "" "blendLoop" bool 1 "blendSpeed" float 1 "blendWeight" float 0 "clipAsset" string "" "controllerAsset" string "asset://4eb8d3ef-4886-4297-940a-0ae276a0c63c" "controllerParameters" string "{\"Parameter1\":0.0,\"Speed\":0.0}" "crossfadeDuration" float 0.20000000298023224 "elapsed" float 0 "layerAsset" string "" "loop" bool 1 "playbackSpeed" float 1 "playing" bool 1 "reverseEvents" bool 0 "rootMotion" bool 0 "rootMotionAxes" object 2 "fields" object 3 "x" float 1 "y" float 0 "z" float 1 "type" string "Vector3" "rootMotionJoint" string "" "rootMotionRotation" bool 1 "speedCurveAsset" string "" "speedCurveDuration" float 0 "type" string "SkeletalAnimation"
+END_ENTITY
+END_LEVEL

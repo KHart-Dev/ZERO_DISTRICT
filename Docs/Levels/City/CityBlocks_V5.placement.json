@@ -1,0 +1,739 @@
+{
+  "validation": {
+    "base": "CityBlocks_V5.level",
+    "base_sha256": "3221bc145653ae16188d733622f63914058d1c0c52aae5c862f2fbacfdef333d",
+    "protected_existing_legacy_guid": "ccc092dc-274a-b294-c243-21ea848f7511",
+    "city_stage_base_guid": "bb46ab07-166a-5de7-ab04-cc7684d5e985",
+    "redirected_stage_mesh_references": 102,
+    "level_sha256": "e9812f149805e14206bd540875b8a938a6556b6beff4065653cf950c562c7609",
+    "base_entities": 4455,
+    "city_entities": 4453,
+    "donor_slots": 10,
+    "replacement_visuals": 6,
+    "retired_leaf_ids": [
+      "11056060708040011936:4041",
+      "11056060708040011936:4046",
+      "11056060708040011936:4097",
+      "11056060708040011936:4105"
+    ],
+    "new_empty_nodes": 2,
+    "reused_visual_group": "Objects",
+    "colliders_unchanged": 114,
+    "changed_existing_physics": 0,
+    "enabled_new_colliders": 0,
+    "direct_referenced_model_ids": 84,
+    "embedded_dependency_models": 90,
+    "parent_graph": "No missing parents or cycles. Added hierarchy transforms are identity. Camera and sunlight stay scene-global.",
+    "camera_playtest": "Not measured in this manifest."
+  },
+  "placements": [
+    {
+      "model": "SM_ZD_Bathhouse_Chimney",
+      "source_date": "2026-12-19",
+      "entity_id": "11056060708040011936:4045",
+      "old_lots": [
+        {
+          "id": "4045",
+          "model": "SM_Building_A"
+        },
+        {
+          "id": "4046",
+          "model": "SM_Building_B"
+        }
+      ],
+      "zone": "Intro north",
+      "center_m": [
+        20.33,
+        1.5,
+        27.565
+      ],
+      "yaw_deg": 0,
+      "uniform_scale": 0.97109831,
+      "lot_width_depth_m": [
+        9.235,
+        8.42
+      ],
+      "why": "Neighborhood bathhouse by the east end of the old shopping street."
+    },
+    {
+      "model": "SM_ZD_Printworks_Northlight",
+      "source_date": "2026-12-19",
+      "entity_id": "11056060708040011936:4096",
+      "old_lots": [
+        {
+          "id": "4096",
+          "model": "SM_Building_D"
+        },
+        {
+          "id": "4097",
+          "model": "SM_Building_B"
+        }
+      ],
+      "zone": "South retail",
+      "center_m": [
+        -16.13667,
+        0.0,
+        -21.025
+      ],
+      "yaw_deg": -180,
+      "uniform_scale": 0.97724546,
+      "lot_width_depth_m": [
+        12.3017,
+        8.18
+      ],
+      "why": "South retail edge: two adjoining bays fit the wide northlight print shop."
+    },
+    {
+      "model": "SM_ZD_Transit_WaitingHall",
+      "source_date": "2026-12-19",
+      "entity_id": "11056060708040011936:4104",
+      "old_lots": [
+        {
+          "id": "4104",
+          "model": "SM_Building_B"
+        },
+        {
+          "id": "4105",
+          "model": "SM_Building_F"
+        }
+      ],
+      "zone": "B east",
+      "center_m": [
+        77.345,
+        0.0,
+        -18.845
+      ],
+      "yaw_deg": -180,
+      "uniform_scale": 1.0,
+      "lot_width_depth_m": [
+        8.925,
+        8.18
+      ],
+      "why": "Waiting hall on the existing east-side transport frontage; no change to intersection."
+    },
+    {
+      "model": "SM_ZD_ShoeRepair_Wedge",
+      "source_date": "2026-12-21",
+      "entity_id": "11056060708040011936:4065",
+      "old_lots": [
+        {
+          "id": "4065",
+          "model": "SM_Building_C"
+        }
+      ],
+      "zone": "A Market",
+      "center_m": [
+        -13.60567,
+        1.5,
+        6.035
+      ],
+      "yaw_deg": -90,
+      "uniform_scale": 0.99083333,
+      "lot_width_depth_m": [
+        5.965,
+        9.91
+      ],
+      "why": "Small repair storefront faces the existing market sidewalk."
+    },
+    {
+      "model": "SM_ZD_CommunityLaundry_OpenBay",
+      "source_date": "2026-12-21",
+      "entity_id": "11056060708040011936:4040",
+      "old_lots": [
+        {
+          "id": "4040",
+          "model": "SM_Building_F"
+        },
+        {
+          "id": "4041",
+          "model": "SM_Building_C"
+        }
+      ],
+      "zone": "Intro north",
+      "center_m": [
+        -17.005,
+        0.0,
+        27.205
+      ],
+      "yaw_deg": 0,
+      "uniform_scale": 1.0,
+      "lot_width_depth_m": [
+        9.925,
+        7.55
+      ],
+      "why": "Laundry replaces two narrow bays at the west end of the shopping street."
+    },
+    {
+      "model": "SM_ZD_TelephoneExchange_Spall",
+      "source_date": "2026-12-21",
+      "entity_id": "11056060708040011936:4102",
+      "old_lots": [
+        {
+          "id": "4102",
+          "model": "SM_Building_C"
+        }
+      ],
+      "zone": "B east",
+      "center_m": [
+        63.69,
+        0.0,
+        -19.495
+      ],
+      "yaw_deg": -180,
+      "uniform_scale": 1.0,
+      "lot_width_depth_m": [
+        6.035,
+        8.18
+      ],
+      "why": "Utility building on the east approach to the viaduct."
+    }
+  ],
+  "assets": [
+    {
+      "id": "05783a2e-d831-558e-aa67-7dd282468aef",
+      "path": "Assets/Models/Environment/City/Buildings/SM_Building_E.glb",
+      "sha256": "5311a65f41df240cf8bd15f2151e5884d6795e21cdf4ba4c67d9c689b302d41f",
+      "use": "new"
+    },
+    {
+      "id": "089e0222-690d-591c-a97a-6e5333039e29",
+      "path": "Assets/Models/Environment/City/Structures/SM_ZD_MeshFence_End.glb",
+      "sha256": "65dbcfae293fc69daf222c651f6fbb42a0fe10b54b61706d46f7709b0a510af0",
+      "use": "new"
+    },
+    {
+      "id": "0aac9082-05a3-53e7-b7b6-c6e6009078f7",
+      "path": "Assets/Models/Environment/City/Park/SM_Fountain_A.glb",
+      "sha256": "ea16a5ea186e7e3fec8871cbfc1b1013c887956c2f07f52ad69d7b311d0d181a",
+      "use": "new"
+    },
+    {
+      "id": "0ac578ce-7f2d-5e74-af57-a4ef2c8bc5f4",
+      "path": "Assets/Models/Environment/City/Street/SM_Carton_A.glb",
+      "sha256": "bb32a8eda43bb37e8fb1ae3940d05e23876fb4c2487c108941940b023575d06f",
+      "use": "new"
+    },
+    {
+      "id": "0acdf459-0438-532e-9594-77b6ffe3d1ef",
+      "path": "Assets/Models/Environment/City/Structures/SM_ZD_ViaductSpan_Straight.glb",
+      "sha256": "ced78b106122296db8d6f779bbc6f343d32d69818fa134359f9478e88e0ecf3c",
+      "use": "new"
+    },
+    {
+      "id": "0cb9f229-d7b0-57a1-8a0f-ce4e12724db0",
+      "path": "Assets/Models/Environment/City/Buildings/SM_Building_F.glb",
+      "sha256": "6fa54fd433702bf6829d0f3ad0cdb11be18fde6856b400aae0e3b37f832825e2",
+      "use": "new"
+    },
+    {
+      "id": "0f26ea66-ff85-5019-af61-85f4a1af5cc0",
+      "path": "Assets/Models/Environment/City/District/SM_ZD_DistrictMap_Worn.glb",
+      "sha256": "9e260d2eb15a7ba54f719fe765313be218c7df5630224ae8c24af5df4e9d7601",
+      "use": "new"
+    },
+    {
+      "id": "1217149f-b8ef-52c6-9e58-d1e582366725",
+      "path": "Assets/Models/Environment/City/Roads/SM_ZD_Grate_Straight.glb",
+      "sha256": "869988895fd41fe47191ee502de7dbda7881492c04e832e2e497ace1174bdbdc",
+      "use": "new"
+    },
+    {
+      "id": "12b3a758-64fc-5cce-9eba-4877e2bf1bdd",
+      "path": "Assets/Models/Environment/City/Street/SM_Vendor_A.glb",
+      "sha256": "306634ab900ac158c3cda354d06a4cf4974bf5ed01a20bdd743fd71a60e2c79c",
+      "use": "new"
+    },
+    {
+      "id": "21087906-6556-5f13-845f-35ee98c4e456",
+      "path": "Assets/Models/Environment/City/Street/SM_ZD_StreetLamp_Dim.glb",
+      "sha256": "4a80a8cb2857116ae6adc3c3b657bfb5070d86d758728c159a4bc6bfef78b699",
+      "use": "new"
+    },
+    {
+      "id": "22d8b207-18c6-5800-856f-57d1a7ede5f7",
+      "path": "Assets/Models/Environment/City/Roads/SM_ZD_GroundMark_Puddle.glb",
+      "sha256": "c87cd2ad0de23b08ee4e0c816dbbaaf09a606911f3712391654b8efc4fcb794d",
+      "use": "new"
+    },
+    {
+      "id": "2440f6ef-9ff8-5199-b4d4-2df03c09085c",
+      "path": "Assets/Models/Environment/City/Street/SM_Crate_A.glb",
+      "sha256": "0e6a1ae22233dc535ef766a30836f9dc98972a3a60b53a3cc0b057e10cec9931",
+      "use": "new"
+    },
+    {
+      "id": "246132d6-bd02-5ee0-bd30-5fd39d37ac07",
+      "path": "Assets/Models/Environment/City/Structures/SM_ZD_Bollard_FadedBand.glb",
+      "sha256": "b12e6b829877863379f6881f5fb28b00d46b3ee22b5ab83311e9e160d01154ee",
+      "use": "new"
+    },
+    {
+      "id": "254d6a58-ebcd-5f56-b4e1-bfbff039af9f",
+      "path": "Assets/Models/Environment/City/Roads/SM_ZD_Tactile_Warning.glb",
+      "sha256": "2231e400aa10dbf5b13527e26a050d03aa7cdebef88d40c458ea15faf766a292",
+      "use": "new"
+    },
+    {
+      "id": "25a88469-6bc4-549a-8376-0a92dd0d5f5d",
+      "path": "Assets/Models/Environment/City/Street/SM_Sedan_A.glb",
+      "sha256": "e07bb091da7cea0681b8e43ac7cae7bcddcc8ba3aba2544e73af83b0d540d499",
+      "use": "new"
+    },
+    {
+      "id": "28fa63f9-f4ee-36a0-fdb5-3d1e2efca3d4",
+      "path": "Assets/Models/Blockout/CombatTutorialV2/Collision/CombatTutorial_A_Floor_Slab.glb",
+      "sha256": "d184343a785fd64fac7ce185c27cf9560e6e0de36ceb7eeae6551d653ea66a3d",
+      "use": "reused"
+    },
+    {
+      "id": "29d32e5b-03b2-5ccb-a0e9-7e316e810280",
+      "path": "Assets/Models/Environment/City/Daily/2026-12-19/Models/SM_ZD_Bathhouse_Chimney.glb",
+      "sha256": "449cf8239c6a7b5450e58fa0d4dea26d078d337d6cf702029fd8e13e3cc30723",
+      "use": "new"
+    },
+    {
+      "id": "2e95362c-fc04-5e08-8a96-7ba8345df6bf",
+      "path": "Assets/Models/Environment/City/Structures/SM_ZD_ArcadePost_Steel.glb",
+      "sha256": "6ee701161ddb2713fc7b496707d4db2d2eb28dd1e3f68fff07ac9697204aa0a7",
+      "use": "new"
+    },
+    {
+      "id": "32570848-a6fe-5ef0-8b6d-e601fcac1cf7",
+      "path": "Assets/Models/Environment/City/Roads/SM_ZD_GroundMark_DistrictLine.glb",
+      "sha256": "71e57aab49796dfbb338d4cad023b076ea1836ed67ab4246ba1afcfab9185e43",
+      "use": "new"
+    },
+    {
+      "id": "336dddbf-1519-5cf8-be6a-204873a0d5d6",
+      "path": "Assets/Models/Environment/City/Structures/SM_ZD_ViaductSpan_Cracked.glb",
+      "sha256": "0e4e3f0bbdfae8bc908feb403ed685e5c335e28f6fb5deb0be99fa0de7e32796",
+      "use": "new"
+    },
+    {
+      "id": "3be8b189-4b8c-5e39-b3a3-033ba186cfbc",
+      "path": "Assets/Models/Environment/City/Park/SM_Tree_B.glb",
+      "sha256": "72b5259863db67ee2d9008d42f9924f310ee4c6d4d1accc29590f8aeff186eda",
+      "use": "new"
+    },
+    {
+      "id": "40016f77-15a3-5554-9bc3-e6810e4ff949",
+      "path": "Assets/Models/Environment/City/Park/SM_Bed_A.glb",
+      "sha256": "3769821a66b994d754ceb56a0effba04edeed5f98d5afa3e50beb644460c634b",
+      "use": "new"
+    },
+    {
+      "id": "42538094-046d-52c0-b22b-10fe40757b45",
+      "path": "Assets/Models/Environment/City/Park/SM_Grass_A.glb",
+      "sha256": "17c675e9a9f2cb382c6ab7e6b5a4da523ebcb8c38666b43c8d6a53a16e3737bb",
+      "use": "new"
+    },
+    {
+      "id": "4298fa75-ffdc-5708-a538-ba2c80c6cd5f",
+      "path": "Assets/Models/Environment/City/Structures/SM_ZD_ArcadeCanopy_Span.glb",
+      "sha256": "4e1a17c24e7bfa9df4737cca186eefaa0fe7fa9f6a15d17ecd20f3f69e3bfb6f",
+      "use": "new"
+    },
+    {
+      "id": "4c4c01b1-2e01-5da4-938c-c5b3a2c0ca5a",
+      "path": "Assets/Models/Environment/City/Street/SM_Utility_C.glb",
+      "sha256": "0915ca1fef0b719f724b28e22eb9cca4662de52b4f2ea5017d7dd8a7731cbbe1",
+      "use": "new"
+    },
+    {
+      "id": "4e174bfe-c11e-5ed8-8fce-f091aabd9594",
+      "path": "Assets/Models/Environment/City/Street/SM_Debris_B.glb",
+      "sha256": "909faf24a9e051b00d432601431908a57d2069f67658c929ebc877f49fd8901d",
+      "use": "new"
+    },
+    {
+      "id": "52da489c-b258-5550-a415-0afb00ef719e",
+      "path": "Assets/Models/Environment/City/Structures/SM_ZD_ViaductPier_Standard.glb",
+      "sha256": "90ceab9b374aa8883296276da76d0ce3983b8b474bb2f479ee4c575bef07caa9",
+      "use": "new"
+    },
+    {
+      "id": "539d4f96-9ead-50e8-867d-31ba1c86868e",
+      "path": "Assets/Models/Environment/City/Structures/SM_ZD_ParkFence_End.glb",
+      "sha256": "bbf017c50eb643c42f610fa1a4e3e5c35bbab3cce0717df00c7dde7f179c07ea",
+      "use": "new"
+    },
+    {
+      "id": "56ea1389-b7e4-574e-9133-a183e8497fc2",
+      "path": "Assets/Models/Environment/City/Structures/SM_ZD_ParkFence_Straight.glb",
+      "sha256": "9399bd9489bc078dd463c663357bb2a19b8c2c7f15f4987011e1fd090cd62ac8",
+      "use": "new"
+    },
+    {
+      "id": "58938e58-155b-5f66-ab8f-c38d2aae3ffa",
+      "path": "Assets/Models/Environment/City/Buildings/SM_RuinBuilding_Corner_A.glb",
+      "sha256": "01e0fa05711a2e25b294a748a965a835feb6db625b5ab7d3dd772ce3123cd082",
+      "use": "new"
+    },
+    {
+      "id": "5924960f-d730-57fc-969c-2ed153235b53",
+      "path": "Assets/Models/Environment/City/Roads/SM_StopLine_A.glb",
+      "sha256": "aa0eed06ba5980c81bd1bc824ba1b066604985448eccf85cb20641defc24c820",
+      "use": "new"
+    },
+    {
+      "id": "60e75e97-0c94-5c4c-9180-a769570dccb2",
+      "path": "Assets/Models/Environment/City/Buildings/SM_Building_D.glb",
+      "sha256": "f6829fed1214f3b328885d4bdf16593379f9d83fd15030f1e6047e014a69cab9",
+      "use": "new"
+    },
+    {
+      "id": "61bee9a2-4b38-5e55-aa5a-c3bacf2f307f",
+      "path": "Assets/Models/Environment/City/Street/SM_Signal_A.glb",
+      "sha256": "3e1d14ca4ff64f9d417aa2311e4a34f7894e18927069ee42974f34f67422bf5c",
+      "use": "new"
+    },
+    {
+      "id": "65d86ed8-9540-5748-a8f8-8f7c1498bf62",
+      "path": "Assets/Models/Environment/City/Street/SM_Van_A.glb",
+      "sha256": "c9e912f0742d80d8597fb3a7b2e94d4257a4867b0bc508903ad5404b03153cf7",
+      "use": "new"
+    },
+    {
+      "id": "685b5a8d-0716-53a8-9559-9b7015823ccd",
+      "path": "Assets/Models/Environment/City/District/SM_ZD_RosterBoard_Evacuation.glb",
+      "sha256": "04dc5a261ad1b750a0199ac2b347562d33bf4064730fb257a870f44cadc1a54a",
+      "use": "new"
+    },
+    {
+      "id": "69b55c4d-e724-5aab-8004-a56e60a7931b",
+      "path": "Assets/Models/Environment/City/Roads/SM_ZD_GroundMark_Repair.glb",
+      "sha256": "ae02ecd75563b0b5fc9033ce7622e1d256859aa3a4a4675c0b0bd11f119cd4c1",
+      "use": "new"
+    },
+    {
+      "id": "6fb58a1b-860e-510d-ba63-8ec4d8626031",
+      "path": "Assets/Models/Environment/City/Roads/SM_ZD_Manhole_CastIron.glb",
+      "sha256": "c5fe361d01a092bd2b102b77d00dd6747729735557c484c9c024e616c1660928",
+      "use": "new"
+    },
+    {
+      "id": "753f628a-2dee-5893-9516-00083b679449",
+      "path": "Assets/Models/Environment/City/Street/SM_ZD_StreetLamp_Off.glb",
+      "sha256": "60c3306c9b28446075ef5a47c2cb90bdf391983b3a5edab09a320a9fdd74c0ca",
+      "use": "new"
+    },
+    {
+      "id": "76a6f977-78f9-571f-bb1c-3303610d0fbb",
+      "path": "Assets/Models/Environment/City/Street/SM_Utility_A.glb",
+      "sha256": "4990db95663c2f747de817b02073010bb1cc9f3966c664b2caee19f882b51bdf",
+      "use": "new"
+    },
+    {
+      "id": "76d65cb6-dec5-5c6b-8606-c427ef659052",
+      "path": "Assets/Models/Environment/City/Park/SM_Bench_A.glb",
+      "sha256": "77f57dbd40ddd80aa53ee622382a3eafb1228a968d69af294391490e101bc6e8",
+      "use": "new"
+    },
+    {
+      "id": "77798ad7-e76b-59e6-b598-88bc5eebe7fc",
+      "path": "Assets/Models/Environment/City/Park/SM_Grass_B.glb",
+      "sha256": "732558c212ace001d979357e0057e10f4f7d50b21f195dcea0b42ff262cf00e7",
+      "use": "new"
+    },
+    {
+      "id": "7b88a2cb-40e4-5bb4-a232-ad5754bec094",
+      "path": "Assets/Models/Environment/City/Structures/SM_ZD_ConcreteWall_High.glb",
+      "sha256": "807b6026f9f9f1dffd14e66cbf42788916c11c7637f79bb94946bac08f3f1037",
+      "use": "new"
+    },
+    {
+      "id": "83b189f3-7268-5b24-a230-a25fe6410acd",
+      "path": "Assets/Models/Environment/City/Park/SM_ZD_ParkSurface_Grass.glb",
+      "sha256": "60eb3466bf043e2cfdca5e95eff1f067108265eadff603e9148557df98d427f2",
+      "use": "new"
+    },
+    {
+      "id": "844245cd-90c0-533b-bbe6-ae9435f45e82",
+      "path": "Assets/Models/Environment/City/Buildings/SM_ZD_House_CourtyardDamage.glb",
+      "sha256": "4b2db9e1ae5499ccda8b83b136022f75ce90d2e75234fe021457dd1b11c748f7",
+      "use": "new"
+    },
+    {
+      "id": "88f98538-f8b2-54c8-940c-07163c121389",
+      "path": "Assets/Models/Environment/City/Structures/SM_ZD_MeshFence_Straight.glb",
+      "sha256": "6eb2be36ca96359076ccd74c1cb2b3eab3868120abbb017495b504d8a93a0ab9",
+      "use": "new"
+    },
+    {
+      "id": "8a1f36b7-ff0b-542c-b98e-a167cfe385de",
+      "path": "Assets/Models/Environment/City/Buildings/SM_Building_B.glb",
+      "sha256": "12dd15110ef5ea5da653f35b151b8d5ea3741dc7ed92d0cacadc6a040e9ec03a",
+      "use": "new"
+    },
+    {
+      "id": "8ccf7cb3-1e12-52dc-9a76-9b936128f7a4",
+      "path": "Assets/Models/Environment/City/Street/SM_Stop_A.glb",
+      "sha256": "5f6674964f3314585bde5d9797fa9f0cf558923e584fa35b44eba5da8afe38c1",
+      "use": "new"
+    },
+    {
+      "id": "8d12c5bc-7fc4-5a62-85fc-fa6f06a4a983",
+      "path": "Assets/Models/Environment/City/Street/SM_Guide_A.glb",
+      "sha256": "6d6c3a501ef93418ee375d2ab38d2a93390c6886d84a6a1f8883f7729dd9f28f",
+      "use": "new"
+    },
+    {
+      "id": "8e379ac3-d75d-5dc5-b265-9ce3d815ed75",
+      "path": "Assets/Models/Environment/City/Park/SM_ZD_ParkSurface_Soil.glb",
+      "sha256": "dd4a0c27b11d6f4d077563bf3c58753e0f6e1aa1012b9180e69377f49e0b8753",
+      "use": "new"
+    },
+    {
+      "id": "941e3415-2bdd-5875-9c10-b9c2e1fadb29",
+      "path": "Assets/Models/Environment/City/Street/SM_ZD_StreetLamp_Warm.glb",
+      "sha256": "f199cf6038333e16a901c8821841662a245faca78df8ac5151511bbc24684028",
+      "use": "new"
+    },
+    {
+      "id": "974a4b92-e5ba-5b7f-b3a6-3523b6e7a455",
+      "path": "Assets/Models/Environment/City/Park/SM_ZD_ParkSurface_Gravel.glb",
+      "sha256": "4f54013b84500ba00622cc0dc9d87c8f4b073693668be0ace7f2a2dd84ef997f",
+      "use": "new"
+    },
+    {
+      "id": "98bad95e-c0aa-5fec-974c-4acfa888f53e",
+      "path": "Assets/Models/Environment/City/Park/SM_Bench_B.glb",
+      "sha256": "18744d9506f62f7e68548eb563be61512e599007f35b42accd5365bf1f71642b",
+      "use": "new"
+    },
+    {
+      "id": "a44a866d-e48c-59aa-b732-7bd20afab343",
+      "path": "Assets/Models/Environment/City/Structures/SM_ZD_Bollard_Plain.glb",
+      "sha256": "567105f50e2d414ba5c2312e5b5dfa26e2ab5ee3ced33758221f3c06a3062bd3",
+      "use": "new"
+    },
+    {
+      "id": "a724d504-5f99-5e5f-b41f-2c7e6f2a5699",
+      "path": "Assets/Models/Environment/City/District/SM_ZD_AlarmLamp_Lit.glb",
+      "sha256": "325300803d9191bb1a63d38d911f78c87fd5eae107463835f6ecbbd48ce9e8ee",
+      "use": "new"
+    },
+    {
+      "id": "a737e63b-40b1-5a6b-804c-4d2228d81b0c",
+      "path": "Assets/Models/Environment/City/Daily/2026-12-21/Models/SM_ZD_ShoeRepair_Wedge.glb",
+      "sha256": "dd85096a4ce15b857a0ef4b098da61f2978ad736c5150d654cb458f324491e23",
+      "use": "new"
+    },
+    {
+      "id": "adfa2c88-ea35-58d6-aab6-3e98c38e815f",
+      "path": "Assets/Models/Environment/City/Structures/SM_ZD_Guardrail_Straight.glb",
+      "sha256": "ea371d4670b776fa611eb2e6d241f020a08cd9b2b5d9f0e1a0a855f9c41fa0cd",
+      "use": "new"
+    },
+    {
+      "id": "b6054f2f-08bf-5687-8fee-e64ebeda580d",
+      "path": "Assets/Models/Environment/City/Roads/SM_Asphalt_A.glb",
+      "sha256": "931722bc32005e79d5c265df7dfed07ea972baa1ad3497548e0fc75b6f7488b5",
+      "use": "new"
+    },
+    {
+      "id": "bb46ab07-166a-5de7-ab04-cc7684d5e985",
+      "path": "Assets/Models/Environment/City/StageBase/CityStageBase_V5.glb",
+      "sha256": "abab634e44dc4bb5eecabea15732c0a35dd156866b06e428d0f467e1d1b5031e",
+      "use": "new"
+    },
+    {
+      "id": "bd3696a5-5508-566b-9434-48f61f8f3809",
+      "path": "Assets/Models/Environment/City/Roads/SM_Crosswalk_A.glb",
+      "sha256": "f97aa2d3ef3ab047901791ca4a9be58c6a07d9242fd618eda925a6e37e5b21dc",
+      "use": "new"
+    },
+    {
+      "id": "bfb018c2-807a-5ff6-9a7d-c2688d6abd8f",
+      "path": "Assets/Models/Environment/City/Roads/SM_ZD_Tactile_Guidance.glb",
+      "sha256": "8438a98662fbf3aa254facf31c2e50a21eb7a0f90d54f9125f61d0cd852f5d60",
+      "use": "new"
+    },
+    {
+      "id": "c0e02575-5e66-5675-8eb7-862cae8da051",
+      "path": "Assets/Models/Environment/City/Daily/2026-12-21/Models/SM_ZD_TelephoneExchange_Spall.glb",
+      "sha256": "97260a11eee67c227b4f2717b78f82965f2ab452d2b05736f44126c993c4e725",
+      "use": "new"
+    },
+    {
+      "id": "c17095b5-a1a5-5785-bad4-34d14607465c",
+      "path": "Assets/Models/Environment/City/Roads/SM_ZD_GroundMark_Crack.glb",
+      "sha256": "8e208016d2d01c5a21558147e418dfaf5bcae8c16f523f97c90bd47641e9df31",
+      "use": "new"
+    },
+    {
+      "id": "c69b210e-d78d-5d99-bf81-7d944755ada3",
+      "path": "Assets/Models/Environment/City/Street/SM_Vendor_B.glb",
+      "sha256": "8f13ab505c3f8787701f64f9bd9da38602fc642f1e632a8abe8cfcb9dde6ec75",
+      "use": "new"
+    },
+    {
+      "id": "cc72918f-112d-5058-bf3c-c63ba346cb87",
+      "path": "Assets/Models/Environment/City/Roads/SM_Pavers_A.glb",
+      "sha256": "cf59586c86d7ae2c1a40390242c08919a62a5613f14b7b7adb23aff0286b8df5",
+      "use": "new"
+    },
+    {
+      "id": "d2a6fb57-f960-54c6-9a26-1e7e275a4b3d",
+      "path": "Assets/Models/Environment/City/District/SM_Blockade_A.glb",
+      "sha256": "db94f872bc6daaec37ba4efc5f9a48ec6529030e788e3a75e5272adaba181ab9",
+      "use": "new"
+    },
+    {
+      "id": "db70e03d-786c-59ac-90f9-e4ec4aceadf9",
+      "path": "Assets/Models/Environment/City/District/SM_ZD_SealedGate_Open.glb",
+      "sha256": "7ebd272a4e1a7f5d04edf13a91bbd026dff94839f4ff8d46ae3ec32dcea47e43",
+      "use": "new"
+    },
+    {
+      "id": "dd7732d1-93a3-5d5d-9a1b-16a3d9390d3b",
+      "path": "Assets/Models/Environment/City/Daily/2026-12-19/Models/SM_ZD_Printworks_Northlight.glb",
+      "sha256": "beb5bbbc0ed523da845f74c7597c902af97ba8af61fac3a73e69906c09c9c423",
+      "use": "new"
+    },
+    {
+      "id": "dd77ab3e-c312-5adb-844e-4a7dc16cf37b",
+      "path": "Assets/Models/Environment/City/Buildings/SM_Building_A.glb",
+      "sha256": "7e4912c6aa3244debcc5bc17a883dca0f256e5a5ea5df97a7127ad5b1adff08b",
+      "use": "new"
+    },
+    {
+      "id": "df527576-c17a-558d-81a3-15c1786b4b5f",
+      "path": "Assets/Models/Environment/City/Park/SM_Tree_A.glb",
+      "sha256": "2d5ac8dda92305253cd450adedfd5e4155830c0c2cd0f9e33d6665038558bb11",
+      "use": "new"
+    },
+    {
+      "id": "df5a556d-1397-5c61-94eb-946b699b9552",
+      "path": "Assets/Models/Environment/City/Roads/SM_ZD_GroundMark_ParkingBay.glb",
+      "sha256": "43aeb2ee01842320996f6695ab597366bce720e74d3b55cce48a63e9ec81b5cf",
+      "use": "new"
+    },
+    {
+      "id": "e4ba5f76-8b08-50db-af94-cbc744adf4a7",
+      "path": "Assets/Models/Environment/City/Daily/2026-12-19/Models/SM_ZD_Transit_WaitingHall.glb",
+      "sha256": "1a74e911fb4744d3e2c92405d36e143e55263df55da6b0caf12b0145f0958635",
+      "use": "new"
+    },
+    {
+      "id": "e73e44bf-e928-577b-c059-10fbf6d777cb",
+      "path": "Assets/Models/Blockout/CombatTutorialV2/Collision/CombatTutorial_C_RoundFloor_Slab.glb",
+      "sha256": "bdab44e6ff2bf6e988a4f716245e3e666abced989657bd61385703fee355cd19",
+      "use": "reused"
+    },
+    {
+      "id": "eb86936b-5913-559d-8bb1-f053c7b6f77c",
+      "path": "Assets/Models/Environment/City/Roads/SM_ZD_Curb_Straight.glb",
+      "sha256": "70ea074628a8befab907c39ff4b3664e00edcc533563cca340b7524168692828",
+      "use": "new"
+    },
+    {
+      "id": "ebfe089e-d96f-53d6-a565-08f22eff7a4a",
+      "path": "Assets/Models/Environment/City/District/SM_ZD_BoundaryMarker_Sector07.glb",
+      "sha256": "87389c904eb537a6e7b6668572301321500313d1fbaf67237e1b3e7c50c7baf4",
+      "use": "new"
+    },
+    {
+      "id": "ee52bed2-4627-5b98-8a40-ac9bbacffcb0",
+      "path": "Assets/Models/Environment/City/Park/SM_Grass_C.glb",
+      "sha256": "99cace8c9f11d49057e80acd1cdf84fab9bd58b1ac0c94b1369c2c7de1a3f5c1",
+      "use": "new"
+    },
+    {
+      "id": "f158941a-bc3e-5ae0-bbc9-05a42dbf9bbe",
+      "path": "Assets/Models/Environment/City/Street/SM_Cone_A.glb",
+      "sha256": "47718271ad68f101356ed36ead661a18c515fb24f10a3b09a707112768721480",
+      "use": "new"
+    },
+    {
+      "id": "f16cafbc-f721-5fd3-a3f9-8626cb10a557",
+      "path": "Assets/Models/Environment/City/Daily/2026-12-21/Models/SM_ZD_CommunityLaundry_OpenBay.glb",
+      "sha256": "0b2524bf7cd284834ec15f3b9438fc2aeff5d8de35c0e6955d7dc4ebee6fd729",
+      "use": "new"
+    },
+    {
+      "id": "f26fcfe4-ee7a-5135-948d-0335e2d1b6f7",
+      "path": "Assets/Models/Environment/City/Buildings/SM_ZD_House_Machiya.glb",
+      "sha256": "a62e98b4010ee27b7a2bb4dc1118acca6f8d71aa973d02763bd16ad3a718454f",
+      "use": "new"
+    },
+    {
+      "id": "f277bfe7-b208-583b-895c-9019a5664e07",
+      "path": "Assets/Models/Environment/City/Buildings/SM_ZD_House_Bungalow.glb",
+      "sha256": "d8c2c7dc27cdd76a41b570497392095622faf1190fb5243c87a8ef945ff4b9cf",
+      "use": "new"
+    },
+    {
+      "id": "f2a4ad36-1963-5351-a376-91f43ed2f9ae",
+      "path": "Assets/Models/Environment/City/District/SM_ZD_BoundaryMarker_Sector12Worn.glb",
+      "sha256": "f9c6bb9c75bc844f2ff8cfd165924baa379f95f02622185fa3d53008b2c948de",
+      "use": "new"
+    },
+    {
+      "id": "f9250245-610e-53b4-ba23-533af9aa0a23",
+      "path": "Assets/Models/Environment/City/Park/SM_Hedge_A.glb",
+      "sha256": "bb30177bf95c9a7fcfc6e09fb3f8b1949675b316863fdd383e66c499839f1cc0",
+      "use": "new"
+    },
+    {
+      "id": "fc6fd34b-2f8f-50e5-8eb2-2466774546b1",
+      "path": "Assets/Models/Environment/City/Buildings/SM_Building_C.glb",
+      "sha256": "9445e8b6b25d79ccc1a496759047151cecc1bee50f58af223e77da8886415b79",
+      "use": "new"
+    },
+    {
+      "id": "fe4e778b-b338-52a4-81fb-a695bccfba4b",
+      "path": "Assets/Models/Environment/City/Structures/SM_ZD_BlockWall_Low.glb",
+      "sha256": "5372ec4c4911ccde6ef7bb9bf27fe7b7820126f4e6f59e2fbc06cffe2f7e551b",
+      "use": "new"
+    },
+    {
+      "id": "ffa34765-9f8d-5b73-9b29-78fe229b65aa",
+      "path": "Assets/Models/Environment/City/Roads/SM_ZD_Gutter_Straight.glb",
+      "sha256": "9a00a6a9efd10db23745ca66e9c39936ca1bb7ea49a1736852784a8f7626f0d9",
+      "use": "new"
+    },
+    {
+      "id": "d0d0ce60-27e8-51a0-acab-ada3cb17aae2",
+      "path": "Assets/Models/Environment/City/Daily/2026-12-19/Collision/SM_ZD_Bathhouse_Chimney_COL.glb",
+      "sha256": "99c9ebf8cb254d16b3259d417c0a8c131a05104603613d297459e70efe3cbc09",
+      "use": "new"
+    },
+    {
+      "id": "a69b1019-2c3c-5672-a6e8-88ffc714c1bf",
+      "path": "Assets/Models/Environment/City/Daily/2026-12-19/Collision/SM_ZD_Printworks_Northlight_COL.glb",
+      "sha256": "bf7df1fa2aa23e358286e1042dd829594e21185eba6bbb9720191d88b1f64d2b",
+      "use": "new"
+    },
+    {
+      "id": "47e06eb1-d2af-510b-9146-fadc1241b98a",
+      "path": "Assets/Models/Environment/City/Daily/2026-12-19/Collision/SM_ZD_Transit_WaitingHall_COL.glb",
+      "sha256": "312bfccec749504d8dfe222c1830b297fe4733dd000e25089c30c9b7d276d3e9",
+      "use": "new"
+    },
+    {
+      "id": "f066b7f3-2b18-5e2d-b4e6-85ac1840120f",
+      "path": "Assets/Models/Environment/City/Daily/2026-12-21/Collision/SM_ZD_ShoeRepair_Wedge_COL.glb",
+      "sha256": "77b12cc9ce72605167d398bc7a079c028e261e8a3fc2d8f0277e400059e94732",
+      "use": "new"
+    },
+    {
+      "id": "21c2cd45-63d2-5d34-97d9-e7068957e296",
+      "path": "Assets/Models/Environment/City/Daily/2026-12-21/Collision/SM_ZD_CommunityLaundry_OpenBay_COL.glb",
+      "sha256": "94f5bc943c9291737353dec60c818e4bd6f9550617ffcb7c8b8616d2360aeab2",
+      "use": "new"
+    },
+    {
+      "id": "ebdec62c-c987-5af9-a759-30886e3deea3",
+      "path": "Assets/Models/Environment/City/Daily/2026-12-21/Collision/SM_ZD_TelephoneExchange_Spall_COL.glb",
+      "sha256": "8ca8784716380f338517ac080d9d95ef5574e17a361fcfaba88fc1b05a1a3fc0",
+      "use": "new"
+    }
+  ],
+  "notes": [
+    "All positions are metres, Nexus Y-up. glTF +Z signage faces Nexus local -Z after import.",
+    "Placement uses the previous facade edge and yaw, uniform scale; each replacement bbox fits its former lot union. Frontage clearance 0.015m.",
+    "Only existing gameplay colliders are active. The six separate daily collision GLBs are supplied for reuse; they are not additional obstacles in this level.",
+    "Look under City > Objects / Colliders. Per-street and zone groups remain under Objects. Camera and lighting use a distinct Outliner folder."
+  ]
+}

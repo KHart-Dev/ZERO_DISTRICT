@@ -1,9 +1,19 @@
 {
   "aliases": {
-    "startup.level": "6bf92b4d-0c2b-425b-972e-1c740f553369"
+    "blockout/combattutorial_v2_confirmation.level": "9df20c9b-fd1a-46b1-aa25-b1619beee5b2",
+    "blockout/combattutorial_v2_confirmation.level.outliner.json": "3e340ab0-7b9c-4db9-ae32-8d7ba650327c",
+    "city/cityblocks_v5.level": "e9dae222-4000-5066-866d-50d701533397",
+    "city/cityblocks_v5.level.outliner.json": "793863c2-4404-44dd-88a3-e24747a1b683",
+    "startup.level": "6bf92b4d-0c2b-425b-972e-1c740f553369",
+    "streetandpark_blockout.level": "5bd1e81d-4c9e-42a1-861d-95ecd35e8803"
   },
   "assets": {
-    "6bf92b4d-0c2b-425b-972e-1c740f553369": "Startup.level"
+    "3e340ab0-7b9c-4db9-ae32-8d7ba650327c": "Blockout/CombatTutorial_V2_Confirmation.level.outliner.json",
+    "5bd1e81d-4c9e-42a1-861d-95ecd35e8803": "StreetAndPark_Blockout.level",
+    "6bf92b4d-0c2b-425b-972e-1c740f553369": "Startup.level",
+    "793863c2-4404-44dd-88a3-e24747a1b683": "City/CityBlocks_V5.level.outliner.json",
+    "9df20c9b-fd1a-46b1-aa25-b1619beee5b2": "Blockout/CombatTutorial_V2_Confirmation.level",
+    "e9dae222-4000-5066-866d-50d701533397": "City/CityBlocks_V5.level"
   },
   "version": 1
 }

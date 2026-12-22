@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "folders": [
+    "01 - City",
+    "02 - Camera and lighting"
+  ],
+  "membership": {
+    "11056060708040011936:9001": "01 - City",
+    "14133473404190817421:1": "02 - Camera and lighting",
+    "14133473404190817421:2": "02 - Camera and lighting"
+  }
+}

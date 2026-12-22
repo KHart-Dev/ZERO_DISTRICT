@@ -599,6 +599,10 @@
         <member name="T:Nexus.Managed.GameDebug">
             <summary>World所有threadで使う診断API。Stop/Reload後の参照は失効する。呼出しはRelease構成でも有効。</summary>
         </member>
+        <member name="M:Nexus.Managed.GameDebug.ViewportText(Nexus.Managed.GameLogLevel,System.String,System.Single,System.Nullable{System.Numerics.Vector4})">
+            <summary>Shows a debug message in the editor viewport while this world is active.
+            Duration is real seconds (.05–60); an optional color is RGBA in [0,1].</summary>
+        </member>
         <member name="M:Nexus.Managed.GameDebug.LogException(System.Exception)">
             <summary>型名・message・stack trace・inner exceptionをEngineのErrorログへ送る。</summary>
         </member>

@@ -1,4 +1,5 @@
 using Nexus.Managed;
+using System.Data.Common;
 using System.Numerics;
 
 namespace NexusGameScripts.MManagedGameplay;
@@ -11,6 +12,9 @@ public sealed class PlayerMove : ScriptBehaviour
     [Header("Basic")]
     [Expose(Id = "moveSpeed")]
     public float MoveSpeed{get;set;} = 5.0f;
+
+    [Expose(Id = "SprintSpeedRaito")]
+    public float SprintSpeedRaito{get;set;} = 1.5f;
 
     protected override void OnUpdate(float deltaTime)
     {
