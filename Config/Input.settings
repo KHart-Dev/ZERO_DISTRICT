@@ -4,6 +4,11 @@
       "active": true,
       "asset": "asset://62c62b94-f31d-4c5c-a26e-87d614e966cd",
       "priority": 0
+    },
+    {
+      "active": true,
+      "asset": "asset://014a2f07-91e2-41ad-b31c-1c3a42a02f9d",
+      "priority": 0
     }
   ],
   "version": 2

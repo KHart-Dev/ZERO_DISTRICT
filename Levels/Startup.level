@@ -43,7 +43,7 @@ CAMERA 1 0.785398185 0.100000001 1000 1 1 0
 PRIMITIVE 0
 DIRECTIONAL_LIGHT 0
 COMPONENTS 1
-COMPONENT "Script" object 2 "fields" object 5 "additional" array 0 "enabled" bool 1 "propertyState" string "{\"schemaVersion\":1,\"types\":{\"ManagedGameplay.behaviours.OrbitRotate\":{\"values\":{\"distance\":{\"Float\":4.5},\"followSpeed\":{\"Float\":5.0},\"height\":{\"Float\":1.100000023841858},\"sensitivity\":{\"Float\":5.0},\"target\":{\"EntityReference\":\"bf2a2a0e04f5a7ef0000000000000003\"}},\"version\":1}}}" "scriptType" string "ManagedGameplay.behaviours.OrbitRotate" "slotId" object 2 "fields" object 2 "high" uint 1164293086409878460 "low" uint 2 "type" string "PersistentId" "type" string "Script"
+COMPONENT "Script" object 2 "fields" object 5 "additional" array 0 "enabled" bool 1 "propertyState" string "{\"schemaVersion\":1,\"types\":{\"ManagedGameplay.behaviours.OrbitRotate\":{\"values\":{\"Target\":{\"EntityReference\":\"66e0e4aaf0cae323000000000000000e\"}},\"version\":1}}}" "scriptType" string "ManagedGameplay.behaviours.OrbitRotate" "slotId" object 2 "fields" object 2 "high" uint 13004313325491960891 "low" uint 5 "type" string "PersistentId" "type" string "Script"
 END_ENTITY
 ENTITY 16145856007842734973 14 "SM_ZD_Bollard_FadedBand"
 TRANSFORM -11.0464172 0.100000143 -6.61078024 0 0 0 1 1 1 1
