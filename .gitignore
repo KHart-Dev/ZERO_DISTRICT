@@ -105,8 +105,12 @@ DerivedDataCache/
 *.nxbuild
 *.nxcache
 /Nexus.Engine.local.props
-/.nexus-preview/LastLaunch.txt
-/.nexus-preview/ProjectThumbnail.png
+/.nexus-preview/
+.nexus-trash/
+/.nexus.modules.lock
+/.nexus.deployment.lock
+/SDK/Managed/
+/Nexus.CSharp.code-workspace
 
 # --- VS Code ---
 # 個人設定は除外し、共有したい設定だけ残す
